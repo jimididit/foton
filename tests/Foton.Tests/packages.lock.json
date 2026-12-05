@@ -33,9 +33,9 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[4.0.1, )",
-        "resolved": "4.0.1",
-        "contentHash": "8CoAaZkniVekR1ycJyxn+hOz+6ZQCDPcoIsIs6ujd4WyFcBMlxGNU15Qb8Uxd4iO4UmOuETb0M6vzBbwX/mfLA==",
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "zRaPcOvd5MTEJlYqRVf4J3zgr2yNL/QDUV13hNJAumjHOwEXvAnSBqSoWTkILdFXbWyQ+VJki7eTWoLJwv5AhQ==",
         "dependencies": {
           "Microsoft.TestPlatform.ObjectModel": "17.13.0"
         }
@@ -114,38 +114,38 @@
       "foton.analyze": {
         "type": "Project",
         "dependencies": {
-          "Foton.Baseline.Compare": "[3.3.2, )",
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Package": "[3.3.2, )",
-          "Foton.Report": "[3.3.2, )"
+          "Foton.Baseline.Compare": "[3.4.0, )",
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Package": "[3.4.0, )",
+          "Foton.Report": "[3.4.0, )"
         }
       },
       "foton.baseline.capture": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Win": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Win": "[3.4.0, )"
         }
       },
       "foton.baseline.compare": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Report": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Report": "[3.4.0, )"
         }
       },
       "foton.carve": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )"
         }
       },
       "foton.collect": {
         "type": "Project",
         "dependencies": {
-          "Foton.Analyze": "[3.3.2, )",
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Win": "[3.3.2, )"
+          "Foton.Analyze": "[3.4.0, )",
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Win": "[3.4.0, )"
         }
       },
       "foton.core": {
@@ -154,40 +154,40 @@
       "foton.package": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )"
         }
       },
       "foton.parse": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Package": "[3.3.2, )",
-          "Foton.Report": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Package": "[3.4.0, )",
+          "Foton.Report": "[3.4.0, )"
         }
       },
       "foton.patterns": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )"
         }
       },
       "foton.report": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )"
         }
       },
       "foton.tools": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )",
-          "Foton.Package": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )",
+          "Foton.Package": "[3.4.0, )"
         }
       },
       "foton.win": {
         "type": "Project",
         "dependencies": {
-          "Foton.Core": "[3.3.2, )"
+          "Foton.Core": "[3.4.0, )"
         }
       },
       "foton.win.ui": {
